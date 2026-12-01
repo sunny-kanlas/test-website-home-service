@@ -1,0 +1,25 @@
+# FixRight Home Services
+
+> Plumbing, electrical and AC repair service in Adyar, Chennai, Tamil Nadu, serving South Chennai. Verified technicians, fixed visiting charge of ₹299, same-day visits and a 30-day warranty on repairs.
+
+FixRight Home Services sends verified plumbers, electricians and AC technicians to homes in South Chennai, with fixed visiting charges and a 30-day service warranty.
+
+- Address: No. 18, 2nd Cross Street, Gandhi Nagar, Adyar, Chennai, Tamil Nadu 600020, India
+- Phone: +91 98842 15670
+- Hours: Every day 08:00–20:00
+- Services: Plumbing, electrical, AC service and repair, small renovation
+- Areas: Adyar, Besant Nagar, Velachery, T. Nagar, Mylapore, Thiruvanmiyur
+- Visiting charge: ₹299 (waived if you go ahead with the repair)
+- Founded: 2015
+
+## Pages
+
+- [Home](https://sunny-kanlas.github.io/test-website-home-service/): Service overview and FAQ
+- [About](https://sunny-kanlas.github.io/test-website-home-service/about.html): Company story and team
+- [Plumbing](https://sunny-kanlas.github.io/test-website-home-service/services/plumbing.html): Plumbing services
+- [Electrical](https://sunny-kanlas.github.io/test-website-home-service/services/electrical.html): Electrical services
+- [Prices](https://sunny-kanlas.github.io/test-website-home-service/pricing.html): Price list
+- [Areas](https://sunny-kanlas.github.io/test-website-home-service/service-areas.html): Areas served
+- [Book](https://sunny-kanlas.github.io/test-website-home-service/book-a-quote.html): Booking and quote form
+- [Contact](https://sunny-kanlas.github.io/test-website-home-service/contact.html): Phone and address
+- [Blog](https://sunny-kanlas.github.io/test-website-home-service/blog.html): Maintenance tips

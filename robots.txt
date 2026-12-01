@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sunny-kanlas.github.io/test-website-home-service/sitemap.xml
